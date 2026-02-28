@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css">
+    <title>E-commerce Store</title>
+</head>
+<body>
+    
+    <main>
+        <nav>
+            <h1>E-commerce</h1>
+            <div class="div1">
+                <p id="home">Home</p>
+                <p>Product</p>
+                <p id="cart">Cart</p>
+            </div>
+            <div class="div2">
+                <i class="ri-shopping-cart-2-line"></i>
+                <i class="ri-user-fill"></i>
+            </div>
+        </nav>
+
+        <div class="add-product-container">
+            <h3>Add New Product</h3>
+            <form id="productForm">
+                <input type="text" id="pName" placeholder="Product Name" required>
+                <input type="text" id="pCategory" placeholder="Category" required>
+                <input type="number" id="pPrice" placeholder="Price (Rs.)" required>
+                <input type="text" id="pImage" placeholder="Image URL (Unsplash link, etc.)" required>
+                <button type="submit">Add Product</button>
+            </form>
+        </div>
+
+        <section>
+            </section>
+
+        <div class="cart-screesn">
+            <h3>no item added </h3>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
